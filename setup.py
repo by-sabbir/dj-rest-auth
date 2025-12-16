@@ -31,7 +31,7 @@ setup(
         'djangorestframework>=3.7.0',
     ],
     extras_require={
-        'with_social': ['django-allauth>=0.40.0,<0.45.0'],
+        'with_social': ['django-allauth>=0.40.0,<65.14.0'],
     },
     tests_require=[
         'coveralls>=1.11.1',
